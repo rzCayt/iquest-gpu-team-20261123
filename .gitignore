@@ -1,0 +1,15 @@
+.h20/
+.env
+.env.*
+*.key
+*.pem
+*.dll
+*.cubin
+*.obj
+*.o
+*.exe
+*.sqlite
+*.sqlite-*
+validation/
+__pycache__/
+*.pyc

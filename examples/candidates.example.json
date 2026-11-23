@@ -1,0 +1,13 @@
+[
+  {
+    "source": "examples/offline/A/toy_submit.cu",
+    "producer": "offline-example",
+    "mechanism": "complete device output with grid-stride element ownership",
+    "baseline": null,
+    "changed_cases": [
+      "1024",
+      "4096"
+    ],
+    "expected_points": 0
+  }
+]

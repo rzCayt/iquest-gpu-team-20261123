@@ -1,0 +1,9 @@
+H20_DEVICE name=Simulated sm=90
+H20_CHECK case=4096 scenario=0 mode=1 failure=0 max_abs=0
+H20_CHECK case=4096 scenario=1 mode=1 failure=0 max_abs=0
+H20_PAIR case=4096 rep=0 mode=0 ms=0.010200
+H20_PAIR case=4096 rep=0 mode=1 ms=0.010000
+H20_PAIR case=4096 rep=1 mode=1 ms=0.009900
+H20_PAIR case=4096 rep=1 mode=0 ms=0.010100
+H20_PAIR_COMPLETE case=4096
+H20_COMPLETE

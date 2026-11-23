@@ -1,0 +1,45 @@
+{
+  "score_mode": "mean_capped_ratios",
+  "cap": 1.5,
+  "unscored_tasks": [],
+  "tasks": [
+    {
+      "id": "toy",
+      "base_points": 1000,
+      "baseline_total_us": 30,
+      "cases": [
+        {
+          "id": "1024",
+          "baseline_us": 10,
+          "current_us": 8,
+          "input_bytes": 4096,
+          "output_bytes": 4096,
+          "family": "toy",
+          "launch_floor_us": null,
+          "comparable_reference_us": null
+        },
+        {
+          "id": "4096",
+          "baseline_us": 20,
+          "current_us": 16,
+          "input_bytes": 16384,
+          "output_bytes": 16384,
+          "family": "toy",
+          "launch_floor_us": null,
+          "comparable_reference_us": null
+        }
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "id": "toy_target",
+      "task": "toy",
+      "case": "1024",
+      "expected_us": 7.8,
+      "minutes": 5,
+      "success_probability": 0.5,
+      "evidence": "Synthetic planning demonstration"
+    }
+  ]
+}

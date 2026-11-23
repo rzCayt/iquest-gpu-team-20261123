@@ -1,0 +1,21 @@
+{
+  "origin": "https://example.invalid",
+  "contest": "offline-rehearsal",
+  "account": "offline-team",
+  "device": "H20",
+  "starts_at": "2099-01-01T00:00:00+08:00",
+  "deadline": "2099-12-31T23:59:59+08:00",
+  "blocked_cuda_headers": [],
+  "problems": {
+    "A": {
+      "slug": "toy-plus-one",
+      "title": "Toy Plus One",
+      "directory": "examples/offline/A",
+      "cases": [
+        "1024",
+        "4096"
+      ],
+      "max_points": 1500
+    }
+  }
+}
